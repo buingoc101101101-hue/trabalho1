@@ -1,8 +1,10 @@
  # Documentação do Projeto - Bui Ngoc
 
  ## Sumário
-- 1. Apresentação
-- 2. Comandos Aprendidos
-- 3. Dicas de Produtividade
+## Sumário
+- 1. [Apresentação](perfil.md)
+- 2. [Comandos Aprendidos](comandos-git.md)
+- 3. [Dicas de Produtividade](dicas-terminal.md)
 - 4. Resolução de Problemas
+
  
